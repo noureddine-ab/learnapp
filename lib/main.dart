@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:learnapp/pages/first_page.dart';
 import 'package:learnapp/pages/second_page.dart';
 
@@ -15,20 +15,7 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       home: FirstPage(),
 
-      routes: {
-        '/secondpage' : (context) => SecondPage()
-      },
-
-
-
-
-
-
-
-
-
-
-
+      routes: {'/secondpage': (context) => SecondPage()},
 
       // home: Scaffold(
       //   // appBar: AppBar(
@@ -61,7 +48,6 @@ class MyApp extends StatelessWidget {
       //   //   ),
       //   //   )
 
-
       //   // ListView(
       //   //   scrollDirection: Axis.vertical,
       //   //   children: [
@@ -78,19 +64,17 @@ class MyApp extends StatelessWidget {
       //   //     ),
 
       //   //     // 3rd box
-      //   //     Container(height: 350, 
+      //   //     Container(height: 350,
       //   //     color: Colors.deepOrange[200],
       //   //     ),
       //   //   ],
       //   //)
 
-
-
       //   // Column(
       //   //   mainAxisAlignment: MainAxisAlignment.center,
       //   //   crossAxisAlignment: CrossAxisAlignment.start,
       //   //   children: [
-      //   //     // 1st box  
+      //   //     // 1st box
       //   //     Expanded(
       //   //       child: Container(
       //   //         color: Colors.deepPurple,

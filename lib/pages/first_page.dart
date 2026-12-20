@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FirstPage extends StatelessWidget {
   const FirstPage({super.key});
@@ -6,14 +6,14 @@ class FirstPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("1st Page"),),
+      appBar: AppBar(title: Text("1st Page")),
       body: Center(
         child: ElevatedButton(
           child: Text("Go To Second page"),
           onPressed: () {
             Navigator.pushNamed(context, '/secondpage');
-          }
-        )
+          },
+        ),
       ),
     );
   }
